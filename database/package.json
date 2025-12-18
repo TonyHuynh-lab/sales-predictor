@@ -1,0 +1,17 @@
+{
+  "name": "sales-predictor-database",
+  "version": "1.0.0",
+  "description": "Database seeding script for sales predictor",
+  "main": "seed.js",
+  "scripts": {
+    "seed": "node seed.js"
+  },
+  "keywords": ["database", "mysql", "seeding"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "mysql2": "^3.6.5",
+    "dotenv": "^16.3.1",
+    "csv-parse": "^5.5.3"
+  }
+}
