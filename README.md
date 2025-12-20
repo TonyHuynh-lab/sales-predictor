@@ -4,7 +4,7 @@ This full-stack application provides real-time insights, predictive analytics, a
 
 ## Technology Stack
 
-- **Backend**: TBD
+- **Backend**: Node.js/Express
 - **Database**: MySQL 8.0
 - **ML Service**: TBD
 - **Frontend**: TBD
