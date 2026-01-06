@@ -1,0 +1,103 @@
+.table-container {
+    overflow-x: auto;
+}
+
+.customers-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+.customers-table thead {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+}
+
+.customers-table th {
+    padding: 16px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.customers-table th:first-child {
+    border-top-left-radius: 8px;
+}
+
+.customers-table th:last-child {
+    border-top-right-radius: 8px;
+}
+
+.customers-table tbody tr {
+    transition: background-color 0.2s ease;
+}
+
+.customers-table tbody tr:hover {
+    background-color: #f8f9ff;
+}
+
+.customers-table tbody tr:nth-child(even) {
+    background-color: #fafafa;
+}
+
+.customers-table td {
+    padding: 16px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.rank-cell {
+    text-align: left;
+}
+
+.rank-badge {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    background: #e0e0e0;
+    color: #666;
+    font-weight: 700;
+    font-size: 12px;
+}
+
+.rank-badge.top-three {
+    background: linear-gradient(135deg, #ffd700 0%, #ffed4e 100%);
+    color: #8b4513;
+    box-shadow: 0 2px 8px rgba(255, 215, 0, 0.3);
+}
+
+.customer-id {
+    font-family: 'Courier New', monospace;
+    font-weight: 600;
+    color: #667eea;
+    text-align: left;
+}
+
+.demographic-info {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.gender-badge {
+    font-size: 20px;
+    margin-right: 8px;
+}
+
+.age-text {
+    color: #666;
+    font-size: 14px;
+}
+
+.purchases {
+    text-align: center;
+    padding-right: 40px !important;
+    min-width: 80px;
+}
+
+.amount {
+    font-weight: 700;
+    color: #2e7d32;
+    text-align: left;
+}

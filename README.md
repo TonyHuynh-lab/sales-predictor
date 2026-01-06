@@ -44,3 +44,6 @@ http://localhost:8081 or http://localhost:8080
 refer to database/query_testing.txt
 ```
 
+docker-compose up -d (database)
+cd backend && npm run dev (API on port 5000)
+cd frontend && npm run dev
